@@ -1,0 +1,327 @@
+body {
+    background: url("https://upload.wikimedia.org/wikipedia/commons/1/1b/KIRKAMON_SABTANG_ISLAND%2C_BATANES.jpg")
+                no-repeat center center fixed;
+    background-size: cover;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #7bdaf1;
+    color: black;
+}
+
+.navbar .logo h1 {
+    font-size: 1.5em;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+    text-decoration: none;
+
+}
+
+.nav-links li a:hover {
+    background: #1aceee;
+    color: #000;
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+.hero-text h1 {
+    font-size: 3em;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+.intro {
+    padding: 40px 60px;
+    text-align: justify;
+    color: white
+}
+
+.intro h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.gallery {
+    padding: 40px 60px;
+}
+
+.gallery h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    font-weight: bold;
+    font-size: 1.2em;
+    text-align: center;
+    padding: 15px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .overlay {
+    opacity: 1;
+}
+
+
+footer {
+    background: #8be2f8;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.page-title {
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.destination {
+    width: 80%;
+    margin: 30px auto;
+    background: rgba(0,0,0,0.5);
+    padding: 25px;
+    border-radius: 10px;
+    color: white;
+}
+
+.destination img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.activity-category {
+    width: 80%;
+    margin: 30px auto;
+    background: rgba(0,0,0,0.5);
+    padding: 25px;
+    border-radius: 10px;
+    color: white;
+}
+
+.activity-category h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.category-icon {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.activity-category ul {
+    margin-left: 20px;
+    line-height: 1.6;
+}
+
+.page-title h1 {
+    font-size: 3rem;
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.activity-images {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    justify-content: center;
+}
+
+.activity-images img {
+    width: 300px;
+    height: 180px;   
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.history-section, .cultural-highlights {
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    color: white;
+    line-height: 1.7;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    text-align: justify;
+}
+
+.cultural-highlights .culture-lists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.cultural-highlights .culture-column {
+    flex: 1 1 45%;
+    min-width: 250px;
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.cultural-highlights h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.cultural-highlights ul {
+    margin-left: 20px;
+    line-height: 1.6;
+}
+
+.itinerary-section, .travel-tips, .packing-checklist, .contact-form-section {
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(0,0,0,0.5);
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    border: 1px solid white;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background: rgba(255,255,255,0.2);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input, form textarea, form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+}
+
+form button {
+    background-color: #ff6600;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #e65c00;
+}
+
+.travel-tips h2,
+.packing-checklist h2 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    text-align: left;
+}
+
+.travel-tips ul,
+.packing-checklist ul {
+    font-size: 0.95rem;
+    margin-left: 20px;
+    line-height: 1.6;
+}
